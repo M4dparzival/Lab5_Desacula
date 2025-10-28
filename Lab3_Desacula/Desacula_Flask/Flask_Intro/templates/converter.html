@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Infix to Postfix Converter</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='images/converter.css') }}">
+</head>
+<body>
+<nav>
+  <a href="/">Home</a>
+  <a href="/profile">Profile</a>
+  <a href="/contact">Contact</a>
+  <a href="/works">Works</a>
+</nav>
+
+  <h2>Infix to Postfix Converter</h2>
+
+  <form method="POST">
+    <label>Enter Infix Expression:</label>
+    <input type="text" name="infix" required>
+    <button type="submit">Convert to Postfix</button>
+  </form>
+
+  {% if result %}
+    <p>Postfix: {{ result }}</p>
+  {% endif %}
+</body>
+</html>
